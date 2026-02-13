@@ -1,20 +1,71 @@
 # Skill Sharing Platform - Project Wiki
 
-## Project Overview
-Brief description of your skill-sharing platform
+## Welcome
 
-## Quick Links
-- [Project Documentation]
-- [Development Guidelines](Development-Guidelines)
-- [Task Management]
+This Wiki serves as the central documentation repository for the **CS4135 Software Architectures Project** - a Skill Sharing Platform that connects students seeking help with tutors offering knowledge or skills.
+
+## Project Overview
+
+**Problem Statement:**
+Students struggle to find reliable and convenient help for specific subjects or skills. Current solutions lack structured scheduling, secure communication, and reliable feedback mechanisms.
+
+**Proposed Solution:**
+A web-based application that facilitates skill sharing between tutors and students through an organized, user-friendly platform featuring:
+- Secure user authentication with role-based access control
+- Tutor profiles with skills and availability
+- Appointment booking with integrated calendar
+- Real-time asynchronous messaging
+- Feedback and rating system
+- Intelligent tutor matching
+
+## Quick Navigation
+
+- 📋 [Project Documentation](Project-Documentation)
+- 🏗️ [Architecture Design](Architecture-Design)
+- 🔌 [API Documentation](API-Documentation)
+- 🗄️ [Database Schema](Database-Schema)
+- 📝 [Meeting Notes](Meeting-Notes)
+- 💻 [Development Guidelines](Development-Guidelines)
+- 📊 [Sprint Planning](Sprint-Planning)
+- 👥 [Team Contributions](Team-Contributions)
 
 ## Team Members
-- **Zoe Dunworth** - Backend Development
-- **Maeve Bray** - Backend Development
-- **Sharon Akachi-Kanu** - Frontend Development
-- **Rebecca Meade** - Frontend Development
-- **Sarah Kelly** - Frontend Development & Testing
+
+| Name | Student ID | Primary Role |
+|------|-----------|--------------|
+| **Zoe Dunworth** | 22338594 | Backend Development - Calendar/Scheduling |
+| **Maeve Bray** | 22347544 | Backend Development - Filtering/Admin |
+| **Rebecca Meade** | 22357564 | Backend Development - Authentication |
+| **Sharon Akachi-Kanu** | 22360247 | Frontend Development - Messaging |
+| **Sarah Kelly** | 22340793 | Frontend Development - Admin/Testing |
 
 ## Repository Links
-- Frontend: [link]
-- Backend: [link]
+
+- **Frontend (React):** [CS4135SkillProject-R](link-to-frontend-repo)
+- **Backend (Spring Boot):** [CS4135Skillsbackend](link-to-backend-repo)
+
+## Technology Stack
+
+**Frontend:**
+- React 18
+- Redux Toolkit (state management)
+- React Router (routing)
+- Axios (API calls)
+
+**Backend:**
+- Spring Boot
+- Spring Security + JWT
+- Spring Data JPA
+- H2/PostgreSQL Database
+- Spring Cloud Gateway
+- Message Broker (RabbitMQ/Kafka)
+
+## Project Status
+
+🟢 **In Progress** - Project Setup Phase Complete
+
+**Last Updated:** February 2026
+
+---
+
+*The team actively maintains this Wiki throughout the development lifecycle.*
