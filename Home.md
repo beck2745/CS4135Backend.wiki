@@ -7,16 +7,18 @@ This Wiki serves as the central documentation repository for the **CS4135 Softwa
 ## Project Overview
 
 **Problem Statement:**
-Students struggle to find reliable and convenient help for specific subjects or skills. Current solutions lack structured scheduling, secure communication, and reliable feedback mechanisms.
+- Students struggle to find reliable and convenient help for specific subjects or skills. Current solutions lack structured scheduling, secure communication, and reliable feedback mechanisms.
 
-**Proposed Solution:**
-A web-based application that facilitates skill sharing between tutors and students through an organized, user-friendly platform featuring:
+**Implemented Solution:**
+- The project delivers a web-based skill sharing platform that supports both students and tutors within a single system. Users can register and authenticate, manage tutoring bookings, communicate through booking-linked messaging, explore tutor profiles and skills, leave reviews, and use administrative reporting and moderation features. The final system is implemented using a microservice architecture, with business capabilities separated into independent services aligned to bounded contexts. Platform-level services such as an API Gateway, Discovery Service, and Config Service support routing, service registration, and centralised configuration.
+
+**Core System Features:**
 - Secure user authentication with role-based access control
-- Tutor profiles with skills and availability
-- Appointment booking with integrated calendar
-- Real-time asynchronous messaging
-- Feedback and rating system
-- Intelligent tutor matching
+- Tutor profiles with skills, ratings, and review support
+- Booking and scheduling workflows for tutoring sessions
+- Messaging linked to bookings
+- Reporting and moderation features for administrative oversight
+- Tutor discovery through profiles, skills, and reviews
 
 ## Quick Navigation
 
@@ -32,9 +34,9 @@ A web-based application that facilitates skill sharing between tutors and studen
 
 [Meeting 11th 03](Meeting-11th-03)
 
-- 💻 [Development Guidelines](Development-Guidelines)
-- 📊 [Sprint Planning](Sprint-Planning)
-- 👥 [Team Contributions](Team-Contributions)
+- [Development Guidelines](Development-Guidelines)
+- [Sprint Planning](Sprint-Planning)
+- [Team Contributions](Team-Contributions)
 
 
 ## Team Members
@@ -61,12 +63,13 @@ A web-based application that facilitates skill sharing between tutors and studen
 - Axios (API calls)
 
 **Backend:**
-- Spring Boot
-- Spring Security + JWT
-- Spring Data JPA
-- H2/PostgreSQL Database
-- Spring Cloud Gateway
-- Message Broker (RabbitMQ/Kafka)
+* Spring Boot
+* Spring Security with JWT
+* Spring Data JPA
+* H2 / PostgreSQL
+* Spring Cloud Gateway
+* Eureka Service Discovery
+* Spring Cloud Config
 
 ## Project Status
 
