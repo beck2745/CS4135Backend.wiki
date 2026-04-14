@@ -13,5 +13,3 @@
 ## Test Coverage Goals
 - Minimum 70% code coverage
 - All critical paths tested
-
-**Author:** Sarah Kelly, Rebecca Meade | Last Updated: [Date]
