@@ -28,6 +28,7 @@ A web-based application that facilitates skill sharing between tutors and studen
 - 💻 [Development Guidelines](Development-Guidelines)
 - 📊 [Sprint Planning](Sprint-Planning)
 - 👥 [Team Contributions](Team-Contributions)
+[Team Meeting 12th 02](Team-Meeting-12th-02)
 
 ## Team Members
 
