@@ -33,4 +33,4 @@ type(scope): brief description
 - Follow layered architecture (Controller -> Service -> Repository)
 - Use DTOs for all API endpoints
 - Implement proper exception handling
-- Add @PreAuthorize for secured endpoints
+
