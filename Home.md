@@ -20,11 +20,11 @@ A web-based application that facilitates skill sharing between tutors and studen
 
 ## Quick Navigation
 
-- 📋 [Project Documentation](Project-Documentation)
-- 🏗️ [Architecture Design](Architecture-Design)
-- 🔌 [API Documentation](API-Documentation)
-- 🗄️ [Database Schema](Database-Schema)
-- 📝 Meeting notes
+- [Project Documentation](Project-Documentation)
+- [Architecture Design](Architecture-Design)
+- [API Documentation](API-Documentation)
+- [Database Schema](Database-Schema)
+- Meeting notes
 
 [Team Meeting 12th 02](Team-Meeting-12th-02)
 
@@ -41,16 +41,16 @@ A web-based application that facilitates skill sharing between tutors and studen
 
 | Name | Student ID | Primary Role |
 |------|-----------|--------------|
-| **Zoe Dunworth** | 22338594 | Backend Development - Calendar/Scheduling |
-| **Maeve Bray** | 22347544 | Backend Development - Filtering/Admin |
-| **Rebecca Meade** | 22357564 | Backend Development - Authentication |
-| **Sharon Akachi-Kanu** | 22360247 | Frontend Development - Messaging |
-| **Sarah Kelly** | 22340793 | Frontend Development - Admin/Testing |
+| **Zoe Dunworth** | 22338594 | Backend Development - Booking & Scheduling |
+| **Maeve Bray** | 22347544 | Backend Development - Admin Features |
+| **Rebecca Meade** | 22357564 | Backend Development - Identity & Access |
+| **Sharon Akachi-Kanu** | 22360247 | Frontend Development - Messaging System |
+| **Sarah Kelly** | 22340793 | Frontend Development - Tutor Profiles & Filtering |
 
 ## Repository Links
 
-- **Frontend (React):** [CS4135SkillProject-R](link-to-frontend-repo)
-- **Backend (Spring Boot):** [CS4135Skillsbackend](link-to-backend-repo)
+- **Frontend (React):** [CS4135SkillProject-R](https://github.com/Maeve-Bray/CS4135GroupProjectFrontEnd)
+- **Backend (Spring Boot):** [CS4135Skillsbackend](https://github.com/beck2745/CS4135Backend)
 
 ## Technology Stack
 
