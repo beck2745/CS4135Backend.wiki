@@ -27,7 +27,6 @@ This Wiki serves as the central documentation repository for the **CS4135 Softwa
 - [API Documentation](API-Documentation)
 - [Database Schema](Database-Schema)
 - [Development Guidelines](Development-Guidelines)
-- [Sprint Planning](Sprint-Planning)
 - [Team Contributions](Team-Contributions)
 - [Meeting Notes](Meeting-Notes)
 
