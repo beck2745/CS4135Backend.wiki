@@ -24,11 +24,13 @@ A web-based application that facilitates skill sharing between tutors and studen
 - 🏗️ [Architecture Design](Architecture-Design)
 - 🔌 [API Documentation](API-Documentation)
 - 🗄️ [Database Schema](Database-Schema)
-- 📝 [Meeting Notes](Meeting-Notes)
+- 📝 Meeting notes
+
+[Team Meeting 12th 02](Team-Meeting-12th-02)
 - 💻 [Development Guidelines](Development-Guidelines)
 - 📊 [Sprint Planning](Sprint-Planning)
 - 👥 [Team Contributions](Team-Contributions)
-[Team Meeting 12th 02](Team-Meeting-12th-02)
+
 
 ## Team Members
 
