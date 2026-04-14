@@ -10,6 +10,8 @@ define project
 
 assign initial roles
 
+identify domain events, service boundaries, policies
+
 # Outcomes of meeting
 
 ## Project description:
@@ -24,3 +26,12 @@ Skill Sharing Platform that connects students seeking help with tutors offering 
 
 ### Outcomes from event storming
 Policies defined: admin moderation action must be logged, message thread requires valid booking, booking requires valid user and valid time, booking end time reached means status change, email must contain correct characters, password must contain correct characters
+
+**Decisions:**
+messaging tied to confirmed booking
+
+reviews only after completion
+
+booking validates identity
+
+admin actions logged
