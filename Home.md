@@ -26,18 +26,19 @@ This Wiki serves as the central documentation repository for the **CS4135 Softwa
 - [Architecture Design](Architecture-Design)
 - [API Documentation](API-Documentation)
 - [Database Schema](Database-Schema)
-- Meeting notes
-
-[Team Meeting 12th 02](Team-Meeting-12th-02)
-
-[Meeting 18th 02](Meeting-18th-02)
-
-[Meeting 11th 03](Meeting-11th-03)
-
 - [Development Guidelines](Development-Guidelines)
 - [Sprint Planning](Sprint-Planning)
 - [Team Contributions](Team-Contributions)
 
+## Meeting notes
+
+* [Team Meeting 12/2](Team-Meeting-12th-02)
+
+* [Meeting 18th/2](Meeting-18th-02)
+
+* [Meeting 11th/3](Meeting-11th-03)
+
+* [Meeting 19/3](Meeting-19th-03)
 
 ## Team Members
 
