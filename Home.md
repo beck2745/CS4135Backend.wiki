@@ -29,6 +29,7 @@ This Wiki serves as the central documentation repository for the **CS4135 Softwa
 - [Development Guidelines](Development-Guidelines)
 - [Team Contributions](Team-Contributions)
 - [Meeting Notes](Meeting-Notes)
+- [Testing](Testing)
 
 
 ## Team Members
